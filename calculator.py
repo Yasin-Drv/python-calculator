@@ -1,4 +1,4 @@
-def caculator():
+def calculator():
     number1 = float(input("enter first number: "))
     operation = input("Enter the operation ( + , - , * , / ): ")
     number2 = float(input("enter the second number: "))
@@ -23,7 +23,7 @@ def caculator():
 
     print(f"Result =, {result:.2f}")
 
-caculator()
+calculator()
 
 
 
